@@ -1,1 +1,0 @@
-Welcome to the Speech_recognition_for_English_and_Korean wiki!

@@ -3,6 +3,7 @@ valid loss: valid cer: test loss: test cer:
 
 # 1. Spikegram
 cer: 0.353399 (cut) 
+
 cer: 0.287187
 
 # 2. MFCC

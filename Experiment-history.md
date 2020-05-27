@@ -38,3 +38,5 @@ cer: 0.266873
 # 5. Mel-spectrogram
 cer: 0.255308
 
+cer: 0.251500
+

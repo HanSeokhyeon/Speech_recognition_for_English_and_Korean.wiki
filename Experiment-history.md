@@ -56,4 +56,13 @@ cer: 0.262462
 
 cer: 0.268616
 
+# 9. Spectrogram40 + Spikegram10
+cer: 0.275388
+
+cer: 0.271438
+
+cer: 0.269040
+
+cer: 0.270246
+
 

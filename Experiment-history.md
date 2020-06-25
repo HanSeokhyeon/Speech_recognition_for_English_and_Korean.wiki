@@ -99,3 +99,13 @@ cer: 0.253582
 cer: 0.255907
 
 cer: 0.248299
+
+# 13. Spikegram k 8
+cer: 0.2929
+
+cer: 0.2912
+
+# 14. Spikegram k 20
+cer: 0.2890
+
+cer: 0.2931

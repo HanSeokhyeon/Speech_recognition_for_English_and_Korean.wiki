@@ -159,3 +159,13 @@ cer: 0.245362
 cer: 0.250218
 
 cer: 0.251676
+
+# 25. Mel40 + Spikegram8
+cer: 0.257372
+
+cer: 0.250073
+
+# 26. Mfcc40 + Spikegram8
+cer: 0.277281
+
+cer: 0.269983

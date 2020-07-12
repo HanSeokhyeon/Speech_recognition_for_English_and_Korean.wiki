@@ -175,7 +175,7 @@ cer: 0.255352
 
 cer: 0.252120
 
-#27. Mfcc40 + Spikegram32
+# 27. Mfcc40 + Spikegram32
 cer: 0.282852
 
 cer: 0.274939

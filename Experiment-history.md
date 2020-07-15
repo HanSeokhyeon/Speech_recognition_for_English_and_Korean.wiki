@@ -1,5 +1,5 @@
 # 1. Spikegram
-cer: 0.353399 (cut) 
+cer: 0.353399 (cut)  
 cer: 0.287187
 cer: 0.282746
 

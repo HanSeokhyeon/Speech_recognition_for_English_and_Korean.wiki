@@ -20,6 +20,7 @@ cer: 0.266873
 # 5. Mel-spectrogram
 cer: 0.255308  
 cer: 0.251500  
+**cer: 0.257195**
 # 6. Mel40 + Spikegram10
 cer: 0.249623  
 cer: 0.251063  

@@ -7,6 +7,7 @@ cer: 0.284784
 # 2. MFCC
 cer: 0.282698  
 cer: 0.286053  
+**cer: 0.284058**  
 # 3. MFCC40 + Spikegram10
 cer: 0.284823  
 cer: 0.280687  
@@ -65,6 +66,7 @@ cer: 0.2931
 # 15. Spikegram k 4
 cer: 0.278847  
 cer: 0.286966  
+**cer: 0.289618**
 # 16. Spikegram k 40
 cer: 0.300679  
 cer: 0.304222  

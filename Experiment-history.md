@@ -122,4 +122,10 @@ cer: 0.282852
 cer: 0.274939  
 # 28. Mfcc40 + Spikegram32_8
 cer: 0.273049  
-cer: 0.270594
+cer: 0.270594  
+# 29. Mel40 + Spikegram 16 + 8
+cer: 0.249778  
+cer: 0.253425  
+# 30. Mel40 + Spikegram 8 + 8
+cer: 0.233981  
+cer: 0.248833  

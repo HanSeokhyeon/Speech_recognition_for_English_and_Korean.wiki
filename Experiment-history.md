@@ -135,3 +135,9 @@ cer: 0.246949
 # 32. Mel40 + Spikegram 2 + 8
 cer: 0.245551  
 cer: 0.244949  
+# 33. Spikegram 16 + 8
+cer: 0.292399  
+cer: 0.294404  
+# 34. Spikegram 8 + 8
+cer: 0.322881  
+cer: 0.334846  

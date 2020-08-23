@@ -141,3 +141,9 @@ cer: 0.294404
 # 34. Spikegram 8 + 8
 cer: 0.322881  
 cer: 0.334846  
+# 35. Spikegram 4 + 8
+cer: 0.447615  
+cer: 0.425358  
+# 36. Spikegram 2 + 8
+cer: 0.497595  
+cer: 0.337895

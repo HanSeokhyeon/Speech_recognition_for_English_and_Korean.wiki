@@ -147,3 +147,8 @@ cer: 0.425358
 # 36. Spikegram 2 + 8
 cer: 0.497595  
 cer: 0.337895
+# 37. Mel40 + Spikegram 8 band + 8
+cer: 0.274466  
+cer: 0.280096  
+cer: 0.266612  
+cer: 0.272937  
